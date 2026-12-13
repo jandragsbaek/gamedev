@@ -11,7 +11,7 @@ int main() {
 #endif
 
 	printf("%i\n", _MSC_VER);
-	printf("%i\n", _MSVC_LANG);
+	printf("%li\n", _MSVC_LANG);
 
 #else
 	printf("clang\n");
