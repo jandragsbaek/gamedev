@@ -5,19 +5,18 @@ int main() {
 
 #ifdef _MSC_VER
 #ifdef __clang__
-	printf("clang-cl\n")
+	printf("clang-cl\n");
 #else
 	printf("MSVC\n");
 #endif
 
-printf("%i\n", _MSC_VER);
-printf("%i\n", __cplusplus);
-printf("%i\n", _MSVC_LANG);
+	printf("%i\n", _MSC_VER);
+	printf("%i\n", _MSVC_LANG);
 
 #else
 	printf("clang\n");
 #endif
 
-	
+	printf("%li\n", __cplusplus);
 	return 0;
 }
